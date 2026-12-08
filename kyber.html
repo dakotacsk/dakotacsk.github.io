@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Kyber: a semester of building a Mac app for shared listening, from customer discovery and a hardware pivot to audio synchronization, user testing, and a venture pitch." />
+    <title>Kyber | Dakota Chang</title>
+    <link rel="icon" href="archive/personal_portfolio/img/pfp_profile.ico" />
+    <link rel="stylesheet" href="style.css?v=kyber-20261207" />
+    <link rel="stylesheet" href="kyber.css" />
+  </head>
+  <body class="kyber-page">
+    <a class="skip-link" href="#main">Skip to project</a>
+    <div class="container">
+      <nav class="nav-main" aria-label="Main navigation">
+        <a href="index.html" class="nav-logo">Dakota Chang</a>
+        <div class="nav-links">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="blog.html" class="nav-link">Blogs and Reflections</a>
+        </div>
+      </nav>
+
+      <!-- Project story grounded in the semester pitch PDF, the team's pitch script
+           (Google Doc 1CXsufABfbjbs0C_BlXHp-qEO3jFKYYZRnr8cKl1SpVE), prototype notes
+           (1U_dq8lbJwXTrmXA7-17hbMSS7ZP-MBzHIBSpAcfUt_g), and local Kyber source/history.
+           Research participants are anonymized. Business figures remain proposals.
+           Screens are extracted from the supplied pitch and December demo recording. -->
+      <main id="main">
+        <a href="index.html#kyber" class="project-back">← All projects</a>
+        <header class="glass-card kyber-hero">
+          <div class="kyber-hero-copy">
+            <p class="project-context">Fall 2026 / Accessibility &amp; audio</p>
+            <h1>Kyber</h1>
+            <p class="kyber-headline">Listening, together.</p>
+            <p class="kyber-intro">One Mac. Different listening devices. The same sound, with a comfortable volume and timing for each listener.</p>
+            <div class="project-actions">
+              <a class="project-button" href="#semester">The semester story ↓</a>
+              <a class="project-text-link" href="#pitch">See the pitch ↗</a>
+            </div>
+          </div>
+          <figure class="kyber-hero-visual">
+            <a href="img/kyber/four-outputs.webp" target="_blank" rel="noopener" aria-label="Open the four-output Kyber screenshot at full size">
+              <img src="img/kyber/four-outputs.webp" alt="The Kyber prototype showing four output strips, each with device selection, volume, mute and timing controls" width="1500" height="961" fetchpriority="high" />
+            </a>
+            <figcaption>The semester prototype, expanded from two outputs to four.</figcaption>
+          </figure>
+        </header>
+
+        <dl class="project-facts">
+          <div><dt>Project</dt><dd>Semester venture &amp; working prototype</dd></div>
+          <div><dt>My focus</dt><dd>Mac app development &amp; technical prototyping</dd></div>
+          <div><dt>Team</dt><dd>Dakota, Audrey, Vanessa &amp; Nicholas</dd></div>
+          <div><dt>Built with</dt><dd>Swift, SwiftUI &amp; the SyncForge audio engine</dd></div>
+        </dl>
+
+        <section class="project-section opportunity" aria-labelledby="opportunity-title">
+          <div class="section-heading">
+            <h2 id="opportunity-title">Clearer sound shouldn’t mean listening alone.</h2>
+            <p>We began with a question about music and cochlear implants. Our conversations brought us to something broader: the freedom to choose how, and with whom, you listen.</p>
+          </div>
+          <div class="opportunity-columns">
+            <blockquote>
+              <p>When a call goes straight to one person’s hearing device, how does everyone else join in?</p>
+              <footer>A shared-listening scenario from our pitch</footer>
+            </blockquote>
+            <div class="project-prose">
+              <p>For some hearing-device users, listening alone and listening with other people require different workarounds: captions, changing outputs, or taking hearing aids off to put headphones on.</p>
+              <p>Kyber routes a Mac’s audio to two to four compatible outputs at once. A listener can use a hearing aid or earbuds while someone beside them listens through speakers, with individual volume and timing controls.</p>
+              <p>Our goal was to work with the devices people already own, without asking them to carry and charge another accessory.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="project-section" id="semester" aria-labelledby="semester-title">
+          <div class="section-heading">
+            <p class="handwritten-label">A semester of listening &amp; building</p>
+            <h2 id="semester-title">The idea changed because we kept talking to people.</h2>
+          </div>
+          <ol class="semester-timeline">
+            <li>
+              <div class="timeline-when">Early semester</div>
+              <div class="timeline-story"><h3>Start with music.</h3><p>Our first concept was a universal hardware audio splitter for unilateral cochlear implant users. We wanted to help people enjoy music across different devices, including an implant and a device in their other ear.</p></div>
+            </li>
+            <li>
+              <div class="timeline-when">Customer discovery</div>
+              <div class="timeline-story"><h3>Question the extra hardware.</h3><p>Across two phases of discovery, our team conducted about 20 interviews with hearing-device users, audiologists and researchers. People wanted more listening options, but another accessory to charge and another confusing app could become obstacles of their own.</p><p>We shifted toward software and widened the use case from music to calls, films and everyday shared listening.</p></div>
+            </li>
+            <li>
+              <div class="timeline-when">November / First prototype</div>
+              <div class="timeline-story"><h3>Make the audio work.</h3><p>I developed the native Mac prototype, building the interface and app logic around the open-source SyncForge engine. We started with two outputs, independent volume and mute, manual timing controls, and a test click to make the timing gap audible.</p><p>A working app let us test the hard question: could software actually send the same sound to different devices and bring their playback into alignment?</p></div>
+            </li>
+            <li>
+              <div class="timeline-when">Late November / Iteration</div>
+              <div class="timeline-story"><h3>Take the guesswork out of setup.</h3><p>Manual synchronization was a lot to ask of a listener. We added microphone calibration for room speakers and tap-based calibration for devices a microphone cannot hear directly. The prototype grew to four outputs, with remembered device timing and named setups.</p></div>
+            </li>
+            <li>
+              <div class="timeline-when">December 1 &amp; 4 / User sessions</div>
+              <div class="timeline-story"><h3>Watch people use it.</h3><p>Two hearing aid users tried Kyber. Their sessions exposed the difference between a working audio path and an easy everyday experience: pairing, disconnections, timing instructions, and finding saved setups all mattered.</p><p>That feedback informed simpler controls, clearer guidance, and the next round of testing.</p></div>
+            </li>
+            <li>
+              <div class="timeline-when">End of semester / Venture pitch</div>
+              <div class="timeline-story"><h3>Ask whether people would keep using it.</h3><p>We brought the prototype, research and business model together in our pitch. Interest was encouraging, but occasional usefulness did not automatically mean someone would pay for a monthly subscription. That distinction shaped our proposed freemium model.</p></div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="project-section" aria-labelledby="prototype-title">
+          <div class="section-heading">
+            <h2 id="prototype-title">From two outputs to a personal listening setup.</h2>
+            <p>Actual screens from the semester prototype. Select a screenshot to see it at full size.</p>
+          </div>
+          <div class="prototype-gallery">
+            <figure>
+              <a class="screenshot-stage" href="img/kyber/two-outputs.webp" target="_blank" rel="noopener" aria-label="Open the two-output screenshot at full size"><img src="img/kyber/two-outputs.webp" alt="Early Kyber interface routing audio to MacBook speakers and AirPods, with independent levels and delays" width="700" height="875" loading="lazy" /></a>
+              <figcaption><strong>A level for each listener.</strong> Choose each output, adjust its volume, or mute it independently.</figcaption>
+            </figure>
+            <figure>
+              <a class="screenshot-stage" href="img/kyber/tap-sync.webp" target="_blank" rel="noopener" aria-label="Open the tap synchronization screenshot at full size"><img src="img/kyber/tap-sync.webp" alt="Kyber tap synchronization screen asking the listener to tap or press space when they hear a click" width="700" height="875" loading="lazy" /></a>
+              <figcaption><strong>Sync by listening.</strong> Tap when you hear a click so Kyber can estimate the difference between devices.</figcaption>
+            </figure>
+          </div>
+          <div class="prototype-notes">
+            <div><h3>Remember the setup.</h3><p>Saved combinations keep devices, volumes and timing together, reducing repeated configuration.</p></div>
+            <div><h3>Account for interruptions.</h3><p>Connection recovery and clear device status became part of the prototype, alongside the audio controls.</p></div>
+          </div>
+          <p class="project-note">These screens preserve the prototype shown during the semester, including controls that later user feedback prompted us to revise.</p>
+        </section>
+
+        <section class="project-section demo-section" aria-labelledby="demo-title">
+          <div class="demo-copy">
+            <h2 id="demo-title">See the prototype in motion.</h2>
+            <p>A 54-second walkthrough of the Mac prototype, using MacBook speakers and AirPods.</p>
+            <details class="demo-walkthrough"><summary>Read the demo walkthrough</summary><p>The demo selects two outputs and adjusts their levels and delay. It shows microphone-based synchronization, then tap calibration: the listener responds to clicks for each device. Finally, it opens device settings and saves a listening setup.</p></details>
+            <p class="project-note">This recording demonstrates the software flow with conventional audio devices. Hearing-device testing is described below.</p>
+          </div>
+          <video controls playsinline preload="none" poster="img/kyber/two-outputs.webp" aria-label="Kyber prototype walkthrough; a written walkthrough is available beside the video">
+            <source src="img/kyber/prototype-demo.mp4" type="video/mp4" />
+            Your browser does not support this video. <a href="img/kyber/prototype-demo.mp4">Open the prototype demo.</a>
+          </video>
+        </section>
+
+        <section class="project-section" aria-labelledby="testing-title">
+          <div class="section-heading">
+            <h2 id="testing-title">What user testing taught us.</h2>
+            <p>The December sessions gave us evidence of usefulness and specific problems to solve. They also showed why compatibility and long-term reliability still need more testing.</p>
+          </div>
+          <div class="research-findings">
+            <article><p class="session-date">December 1</p><h3>Getting sound through was only the beginning.</h3><p>One hearing aid user received the same audio through their aid and the MacBook speakers. Pairing was cumbersome, repeated disconnections interrupted timing work, and saved setups were hard to find.</p><p class="finding-response"><strong>Design response:</strong> clearer connection and sync instructions, more discoverable settings, and timing controls framed as earlier or later.</p></article>
+            <article><p class="session-date">December 4</p><h3>A shared setup started to feel useful.</h3><p>After initial connection problems were resolved, a second hearing aid user used tap calibration in a four-output setup with hearing aids, MacBook speakers and AirPods. They found profiles and added or removed devices without instruction.</p><p class="finding-response"><strong>Next question:</strong> can that experience stay reliable across different computers, hearing devices and repeated everyday use?</p></article>
+          </div>
+          <p class="project-note">These are observations from two prototype sessions. They do not establish universal hearing-device compatibility or validated cochlear implant performance. Revised onboarding and controls still need follow-up testing.</p>
+        </section>
+
+        <section class="project-section" id="pitch" aria-labelledby="pitch-title">
+          <div class="section-heading">
+            <p class="handwritten-label">Audio, untangled.</p>
+            <h2 id="pitch-title">Turning a prototype into a venture pitch.</h2>
+            <p>Our final presentation connects the listening problem, the research that changed our direction, and a proposed path to a sustainable product.</p>
+          </div>
+          <figure class="pitch-cover"><a href="img/kyber/kyber-pitch.pdf" target="_blank" rel="noopener" aria-label="Open the full Kyber pitch PDF"><img src="img/kyber/pitch-cover.webp" alt="Kyber pitch cover: Audio, untangled, with an earbud cable running across the orange slide" width="1100" height="619" loading="lazy" /></a></figure>
+          <div class="pitch-thumbnails">
+            <figure><a href="img/kyber/pitch-research.webp" target="_blank" rel="noopener" aria-label="Open the customer discovery pitch slide"><img src="img/kyber/pitch-research.webp" alt="Pitch slide summarizing 20 interviews, about 100 people contacted, about 60 expressions of interest and two hearing aid user tests" width="1100" height="619" loading="lazy" /></a><figcaption>Customer discovery → a software pivot</figcaption></figure>
+            <figure><a href="img/kyber/pitch-business-model.webp" target="_blank" rel="noopener" aria-label="Open the proposed freemium model pitch slide"><img src="img/kyber/pitch-business-model.webp" alt="Proposed freemium model: a free tier for occasional listeners and a $4.99 per month premium tier for frequent listeners" width="1100" height="619" loading="lazy" /></a><figcaption>A proposed model for occasional &amp; frequent listeners</figcaption></figure>
+          </div>
+          <div class="pitch-summary">
+            <div class="project-prose"><h3>Interest is a starting point.</h3><p>Our team contacted around 100 people, with about 60 expressing interest in Kyber. Those conversations encouraged us to keep testing, while feedback on subscription cost pushed us toward a free basic tier and a proposed $4.99 monthly premium option.</p><p>The pitch includes an $8,000 initial funding target and three-year projections. Those numbers describe a model to test; they are not revenue or adoption we have achieved.</p></div>
+            <div class="pitch-link-panel"><h3>The full story, in slides.</h3><p>Problem, discovery, prototype, market, business model, financial assumptions and next steps.</p><a class="project-button" href="img/kyber/kyber-pitch.pdf" target="_blank" rel="noopener">Open the pitch PDF ↗</a><span class="file-detail">16 slides / PDF</span></div>
+          </div>
+        </section>
+
+        <section class="glass-card project-reflection" aria-labelledby="reflection-title">
+          <div><p class="handwritten-label">What I’m taking forward</p><h2 id="reflection-title">The audio path is only part of the product.</h2><p>I came into Kyber thinking about connecting devices. The semester made the design problem more concrete: help someone get to comfortable sound, understand the controls, and return to a setup without having to solve it all over again.</p><p>The next work is extended user trials, broader device testing, and learning whether the benefit is strong enough for people to keep using it.</p></div>
+          <figure><img src="img/kyber/pitch-listen-together.webp" alt="The team's closing pitch slide: Listen together, with a photo from the beginning of the project" width="1100" height="619" loading="lazy" /><figcaption>Where we started, and what we’re building toward.</figcaption></figure>
+        </section>
+      </main>
+      <footer class="project-footer"><a href="index.html#kyber">← Back to all projects</a><p>Kyber / Fall 2026</p></footer>
+    </div>
+  </body>
+</html>
