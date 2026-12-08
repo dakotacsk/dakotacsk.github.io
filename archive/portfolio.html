@@ -3,12 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dakota Chang's detailed portfolio: Nuggy, Kyber, NFI, production machine learning, research and creative engineering.">
   <title>Dakota Chang | ML Engineer & Entrepreneur</title>
   <link rel="icon" type="image/x-icon" href="personal_portfolio/img/pfp_profile.ico">
   <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css'>
   <link rel="stylesheet" href="portfolio-style.css">
+  <link rel="stylesheet" href="portfolio-updates.css">
 </head>
-<body>
+<body class="detailed-portfolio">
   <!-- Matrix-style background animation -->
   <canvas id="matrix"></canvas>
   
@@ -25,7 +27,8 @@
           </pre>
         </div>
         <nav class="nav-bar">
-          <a href="portfolio.html" class="nav-link active">[HOME]</a>
+          <a href="../index.html" class="nav-link">[MAIN SITE]</a>
+          <a href="#recent-projects" class="nav-link">[RECENT WORK]</a>
           <a href="projects.html" class="nav-link">[ML/AI]</a>
           <a href="webdev.html" class="nav-link">[WEBDEV]</a>
           <a href="teaching.html" class="nav-link">[TEACHING]</a>
@@ -49,7 +52,7 @@
           </div>
           <div class="hero-info">
             <h1 class="glitch" data-text="Dakota Chang">Dakota Chang</h1>
-            <p class="tagline">ML Engineer @ Indico • Co-Founder @ Nuggy • Netflix Fellow • DRF</p>
+            <p class="tagline">CTO &amp; Co-Founder @ Nuggy • ML Engineer • Olin '27</p>
             <div class="status-bar">
               <span class="status-item"><i class="fas fa-map-marker-alt"></i> Boston, MA</span>
               <span class="status-item"><i class="fas fa-graduation-cap"></i> Olin '27</span>
@@ -75,8 +78,9 @@
             <div class="about-text">
               <p class="bio">
                 Hey! I'm Dakota, a machine learning engineer passionate about building AI solutions that drive real-world impact. 
-                Currently juggling multiple exciting roles - developing ML systems at Indico Data, co-founding Nuggy 
-                (AI-powered pricing for cannabis retail), and learning from the best as a Netflix Formation Fellow.
+                I'm the CTO and co-founder of Nuggy, building AI-powered pricing for cannabis retail.
+                My recent work spans production AI agents, a shared-listening Mac app, and an AI prospecting tool for an industrial manufacturer.
+                Previously, I built OCR and prompt-feedback systems at Indico Data and completed the Netflix software engineering fellowship.
               </p>
               <div class="quick-stats">
                 <div class="stat-item">
@@ -85,7 +89,7 @@
                 </div>
                 <div class="stat-item">
                   <span class="stat-label">Languages:</span>
-                  <span class="stat-value">English, Chinese (Native), Spanish</span>
+                  <span class="stat-value">English, Cantonese &amp; Mandarin (Native); Spanish (Novice)</span>
                 </div>
                 <div class="stat-item">
                   <span class="stat-label">Fun Fact:</span>
@@ -93,6 +97,51 @@
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="recent-projects" class="section" aria-labelledby="recent-projects-title">
+      <div class="window">
+        <div class="window-header"><h2 id="recent-projects-title">recent_work / 2026</h2></div>
+        <div class="window-content">
+          <div class="portfolio-download">
+            <p>A quick introduction to my work, ready to share.</p>
+            <a href="../output/pdf/Dakota_Chang_Portfolio.pdf" class="nav-helper-link" download>Download short portfolio (2-page PDF)</a>
+          </div>
+          <div class="projects-grid recent-projects-grid">
+            <article class="project-card" id="nuggy">
+              <div class="project-header"><h3>Nuggy</h3><span class="project-status live">ACTIVE</span></div>
+              <p class="project-description">As CTO and co-founder, I build AI products for cannabis retailers, from pricing workflows to a text-based agent used by more than 100 people.</p>
+              <p class="project-description">I built the agent with LangChain, SendBlue, Anthropic's API, and custom skills and harness. I also lead technical security work with auditors toward SOC 2 Type II readiness.</p>
+              <p class="project-impact">Reached five-figure ARR within two months of launch.</p>
+              <div class="project-tech"><span class="tech-pill">AI agents</span><span class="tech-pill">Product engineering</span><span class="tech-pill">LangChain</span></div>
+              <a href="https://nuggy.io" target="_blank" rel="noopener noreferrer" class="project-link">Explore Nuggy →</a>
+            </article>
+            <article class="project-card" id="kyber">
+              <img class="recent-project-image" src="../img/kyber/four-outputs.webp" alt="Kyber Mac prototype with four audio outputs and individual volume and timing controls" width="1500" height="961" loading="lazy">
+              <div class="project-header"><h3>Kyber</h3><span class="project-status">PROTOTYPE</span></div>
+              <p class="project-description">A Fall 2026 team venture exploring shared listening with hearing devices. I developed the native Mac app and technical prototype using Swift, SwiftUI and the open-source SyncForge audio engine.</p>
+              <p class="project-description">The app routes audio to two to four outputs with independent volume and timing, microphone or tap calibration, and saved setups. Our team's discovery included about 20 interviews; two hearing aid users tried the prototype and informed the next iteration.</p>
+              <p class="project-note">Early prototype testing; broader device compatibility still needs validation.</p>
+              <a href="../kyber.html" class="project-link">Screenshots, user feedback &amp; semester story →</a>
+            </article>
+            <article class="project-card" id="nfi">
+              <img class="recent-project-image" src="../img/nfi/agent.webp" alt="The custom NFI Opportunity and Prototype Agent in ChatGPT" width="1600" height="1000" loading="lazy">
+              <div class="project-header"><h3>NFI AI Agent</h3><span class="project-status">CONSULTING</span></div>
+              <p class="project-description">For our Spring 2026 consulting project with Nameplates for Industry, I designed and tested a custom GPT that turns manufacturing capabilities into prospect research, outreach angles and visual product concepts.</p>
+              <p class="project-description">I configured the instructions and knowledge base around NFI's materials, customer profiles and sales playbook, then refined outputs using accounts such as Formlabs and Orange EV.</p>
+              <p class="project-impact">NFI offered me an internship to continue developing the agent.</p>
+              <p class="project-note">Generated concepts are proposals, not manufactured products or confirmed partnerships.</p>
+              <a href="../nfi.html" class="project-link">The agent, concept iterations &amp; handoff →</a>
+            </article>
+            <article class="project-card" id="gunpla">
+              <img class="recent-project-image" src="../img/gundam_screenshot.png" alt="GunPla Materials project website" loading="lazy">
+              <div class="project-header"><h3>GunPla Materials</h3><span class="project-status">DESIGN</span></div>
+              <p class="project-description">An exploration of materials science through GunPla model design, presented as an interactive website.</p>
+              <a href="https://dakotacsk.com/gundam-mcci2026/" target="_blank" rel="noopener noreferrer" class="project-link">Explore the materials project →</a>
+            </article>
           </div>
         </div>
       </div>
@@ -108,13 +157,14 @@
           <div class="timeline">
             <!-- Nuggy -->
             <div class="timeline-item active">
-              <div class="timeline-date">May 2025 - Present</div>
+              <div class="timeline-date">Sept 2025 - Present</div>
               <div class="timeline-content">
-                <h3>Co-Founder @ <a href="https://nuggy.io" target="_blank" class="company-link">Nuggy</a></h3>
+                <h3>CTO &amp; Co-Founder @ <a href="https://nuggy.io" target="_blank" rel="noopener noreferrer" class="company-link">Nuggy</a></h3>
                 <p class="role-description">Building AI-powered dynamic pricing for cannabis dispensaries</p>
                 <ul class="achievements">
-                  <li>Developing ML solutions to optimize retailer margins and profitability</li>
-                  <li>Currently in stealth mode with early pilot partners</li>
+                  <li>Built a text-based agent for more than 100 users with LangChain, SendBlue, Anthropic's API and custom skills and harness</li>
+                  <li>Led negotiations and contracts with multi-state operators, reaching five-figure ARR within two months of launch</li>
+                  <li>Leading security work with auditors toward SOC 2 Type II readiness</li>
                 </ul>
                 <div class="tech-tags">
                   <span class="tag">Startup</span>
@@ -126,13 +176,14 @@
 
             <!-- Indico Data -->
             <div class="timeline-item">
-              <div class="timeline-date">May 2025 - Present</div>
+              <div class="timeline-date">May 2025 - Aug 2025</div>
               <div class="timeline-content">
-                <h3>Machine Learning Intern @ Indico Data</h3>
+                <h3>R&amp;D Machine Learning Engineer @ Indico Data</h3>
                 <p class="role-description">Optimizing enterprise OCR systems</p>
                 <ul class="achievements">
-                  <li>Reduced OCR inference training costs by <span class="highlight">12%</span> through DSPy benchmarking</li>
-                  <li>Built Streamlit-based "Studio Assistant" for instant prompt quality feedback</li>
+                  <li>Reduced OCR prompt-training spending by <span class="highlight">12%</span> and time requirements by <span class="highlight">30%</span> while maintaining F1 accuracy</li>
+                  <li>Built a new OCR inference pipeline with DSPy</li>
+                  <li>Launched "Studio Assistant" for instant LLM prompt-quality feedback, including Kubernetes deployment, internal routing and service orchestration</li>
                 </ul>
                 <div class="tech-tags">
                   <span class="tag">OCR</span>
@@ -144,14 +195,14 @@
 
             <!-- Netflix -->
             <div class="timeline-item">
-              <div class="timeline-date">May 2025 - Present</div>
+              <div class="timeline-date">May 2025 - Sept 2025</div>
               <div class="timeline-content">
-                <h3>Formation Fellow @ Netflix</h3>
-                <p class="role-description">Preparing for 2026 internship</p>
+                <h3>Software Engineering Fellow @ Netflix</h3>
+                <p class="role-description">Software engineering mentorship and systems projects</p>
                 <ul class="achievements">
                   <li>Selected as 1 of 40 fellows in competitive program</li>
-                  <li>Learning software engineering best practices and system architecture at scale</li>
-                  <li>Deep diving into distributed systems and microservices</li>
+                  <li>Received mentorship from Netflix engineers and recruiters</li>
+                  <li>Designed projects based on Netflix's internal tooling and coding conventions</li>
                 </ul>
                 <div class="tech-tags">
                   <span class="tag">System Design</span>
@@ -162,13 +213,13 @@
 
             <!-- Dorm Room Fund -->
             <div class="timeline-item">
-              <div class="timeline-date">Summer 2025</div>
+              <div class="timeline-date">June 2025 - July 2025</div>
               <div class="timeline-content">
-                <h3>Summer Track @ Dorm Room Fund</h3>
+                <h3>Summer Investor Fellow @ Dorm Room Fund</h3>
                 <p class="role-description">Exploring venture capital and AI trends</p>
                 <ul class="achievements">
-                  <li>Learning about cutting-edge AI trends and VC fundamentals</li>
-                  <li>Developing investment thesis for AI/ML startups</li>
+                  <li>Selected for a competitive investor program with less than 5% acceptance</li>
+                  <li>Developed my investment thesis and refined startup scouting processes</li>
                 </ul>
                 <div class="tech-tags">
                   <span class="tag">Venture Capital</span>
@@ -179,9 +230,9 @@
 
             <!-- Barn Owls -->
             <div class="timeline-item">
-              <div class="timeline-date">Dec 2024 - May 2025</div>
+              <div class="timeline-date">Nov 2024 - May 2025</div>
               <div class="timeline-content">
-                <h3>ML & Operations Intern @ Barn Owls Technology</h3>
+                <h3>Machine Learning Engineer @ Barn Owls Technology</h3>
                 <p class="role-description">Sole ML engineer at ag-tech startup</p>
                 <ul class="achievements">
                   <li>Trained YOLOv11 model achieving <span class="highlight">90%+ accuracy</span> for pest detection</li>
@@ -199,7 +250,7 @@
 
             <!-- Olin -->
             <div class="timeline-item">
-              <div class="timeline-date">Dec 2024 - May 2025</div>
+              <div class="timeline-date">Oct 2023 - Aug 2024</div>
               <div class="timeline-content">
                 <h3>Machine Learning Researcher @ Olin College of Engineering</h3>
                 <p class="role-description">Engineered and deployed an ensemble ML pipeline that autonomously optimizes HVAC set-points across multi-story commercial facilities</p>
@@ -359,12 +410,12 @@
           <div class="leadership-grid">
             <div class="leadership-card">
               <h3>Andover Alumni Angels</h3>
-              <p class="role">Sourcer</p>
-              <p>Evaluated 30+ startup pitches for $2M angel network</p>
+              <p class="role">Investment Analyst / Mar 2025 - Present</p>
+              <p>Evaluated 100+ startups, contributing to the $2M+ invested by a 180-member angel network. Led the paid-membership program to build recurring revenue and expand deal flow.</p>
             </div>
             <div class="leadership-card">
               <h3>Public Interest Tech Project Team</h3>
-              <p class="role">President</p>
+              <p class="role">President / Sept 2023 - Dec 2024</p>
               <p>Built 3 company partnerships, led AAAS-published research</p>
             </div>
           </div>
@@ -380,9 +431,9 @@
         </div>
         <div class="window-content">
           <div class="contact-grid">
-            <a href="mailto:schang2@olin.edu" class="contact-item">
+            <a href="mailto:dakotacsk@gmail.com" class="contact-item">
               <i class="fas fa-envelope"></i>
-              <span>schang2@olin.edu</span>
+              <span>dakotacsk@gmail.com</span>
             </a>
             <a href="tel:+19783274077" class="contact-item">
               <i class="fas fa-phone"></i>
@@ -392,7 +443,7 @@
               <i class="fab fa-github"></i>
               <span>github.com/dakotacsk</span>
             </a>
-            <a href="https://www.linkedin.com/in/dakota-chang-0000abcd/" target="_blank" class="contact-item">
+            <a href="https://www.linkedin.com/in/dakotacsk/" target="_blank" rel="noopener noreferrer" class="contact-item">
               <i class="fab fa-linkedin"></i>
               <span>LinkedIn</span>
             </a>
@@ -400,9 +451,9 @@
               <i class="fas fa-leaf"></i>
               <span>Nuggy.io</span>
             </a>
-            <a href="index.html" class="contact-item">
+            <a href="../index.html" class="contact-item">
               <i class="fas fa-home"></i>
-              <span>MySpace Page</span>
+              <span>dakotacsk.com</span>
             </a>
           </div>
         </div>
@@ -411,7 +462,7 @@
 
     <!-- Footer -->
     <footer class="retro-footer">
-      <p>© 2025 Dakota Chang | Built with nostalgia and <span class="heart">♥</span></p>
+      <p>© 2026 Dakota Chang | Built with nostalgia and <span class="heart">♥</span></p>
       <p class="online-count">Visitors online: <span id="visitor-count">42,069</span></p>
     </footer>
   </div>
