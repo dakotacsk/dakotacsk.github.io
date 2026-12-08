@@ -875,8 +875,8 @@ p.handwriting-note {
   grid-column: span 2;
 }
 
-/* Kyber's real app preview stays visible above its project description. */
-.kyber-project {
+/* Case study previews stay visible above or beside their descriptions. */
+.case-study-project {
   grid-column: span 2;
   padding: 0;
   display: grid;
@@ -886,7 +886,7 @@ p.handwriting-note {
   min-height: 280px;
 }
 
-.kyber-project-preview {
+.case-study-preview {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -896,7 +896,7 @@ p.handwriting-note {
   z-index: 1;
 }
 
-.kyber-project-preview img {
+.case-study-preview img {
   display: block;
   width: 100%;
   height: auto;
@@ -904,24 +904,24 @@ p.handwriting-note {
   box-shadow: 0 12px 28px rgba(61, 61, 61, .12);
 }
 
-.kyber-project-copy {
+.case-study-copy {
   padding: 1.5rem 1.5rem 1.5rem 0;
   position: relative;
   z-index: 1;
 }
 
-.kyber-project-copy h3 { font-size: 1.35rem; }
-.kyber-project a:focus-visible { outline: 3px solid var(--primary-green); outline-offset: 5px; }
+.case-study-copy h3 { font-size: 1.35rem; }
+.case-study-project a:focus-visible { outline: 3px solid var(--primary-green); outline-offset: 5px; }
 
 @media (max-width: 768px) {
-  .kyber-project.glass-card {
+  .case-study-project.glass-card {
     grid-column: 1 / -1;
     padding: 1.5rem;
     gap: 1rem;
     grid-template-columns: 1fr;
   }
-  .kyber-project-preview { padding: 0; }
-  .kyber-project-copy { padding: .5rem 0 0; }
+  .case-study-preview { padding: 0; }
+  .case-study-copy { padding: .5rem 0 0; }
 }
 
 .featured-project {
