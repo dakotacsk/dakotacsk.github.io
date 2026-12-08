@@ -7,8 +7,9 @@
   <link rel="icon" type="image/x-icon" href="personal_portfolio/img/pfp_profile.ico">
   <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css'>
   <link rel="stylesheet" href="portfolio-style.css">
+  <link rel="stylesheet" href="portfolio-updates.css">
 </head>
-<body>
+<body class="detailed-portfolio">
   <!-- Matrix-style background animation -->
   <canvas id="matrix"></canvas>
   
@@ -46,6 +47,39 @@
         <div class="terminal-content">
           <h1 class="glitch" data-text="ML & AI Projects">ML & AI Projects</h1>
           <p class="tagline">Building intelligent systems • Solving real-world problems</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="recent-work-title">
+      <div class="window">
+        <div class="window-header"><h2 id="recent-work-title">recent_projects / 2026</h2></div>
+        <div class="window-content">
+          <div class="projects-grid recent-projects-grid">
+            <article class="project-card" id="kyber">
+              <img class="recent-project-image" src="../img/kyber/four-outputs.webp" alt="Kyber Mac prototype with four audio outputs and individual volume and timing controls" width="1500" height="961" loading="lazy">
+              <div class="project-header"><h3>Kyber</h3><span class="project-status">PROTOTYPE</span></div>
+              <p class="project-description">A Fall 2026 team venture exploring shared listening with hearing devices. I developed the native Mac app and technical prototype using Swift, SwiftUI and the open-source SyncForge audio engine.</p>
+              <p class="project-description">The app routes audio to two to four outputs with independent volume and timing, microphone or tap calibration, and saved setups. Our team's discovery included about 20 interviews; two hearing aid users tried the prototype and informed the next iteration.</p>
+              <p class="project-note">Early prototype testing; broader device compatibility still needs validation.</p>
+              <a href="../kyber.html" class="project-link">Screenshots, user feedback &amp; semester story →</a>
+            </article>
+            <article class="project-card" id="nfi">
+              <img class="recent-project-image" src="../img/nfi/agent.webp" alt="The custom NFI Opportunity and Prototype Agent in ChatGPT" width="1600" height="1000" loading="lazy">
+              <div class="project-header"><h3>NFI AI Agent</h3><span class="project-status">CONSULTING</span></div>
+              <p class="project-description">For our Spring 2026 consulting project with Nameplates for Industry, I designed and tested a custom GPT that turns manufacturing capabilities into prospect research, outreach angles and visual product concepts.</p>
+              <p class="project-description">I configured the instructions and knowledge base around NFI's materials, customer profiles and sales playbook, then refined outputs using accounts such as Formlabs and Orange EV.</p>
+              <p class="project-impact">NFI offered me an internship to continue developing the agent.</p>
+              <p class="project-note">Generated concepts are proposals, not manufactured products or confirmed partnerships.</p>
+              <a href="../nfi.html" class="project-link">The agent, concept iterations &amp; handoff →</a>
+            </article>
+            <article class="project-card" id="gunpla">
+              <img class="recent-project-image" src="../img/gundam_screenshot.png" alt="GunPla Materials project website" loading="lazy">
+              <div class="project-header"><h3>GunPla Materials</h3><span class="project-status">DESIGN</span></div>
+              <p class="project-description">An exploration of materials science through GunPla model design, presented as an interactive website.</p>
+              <a href="https://dakotacsk.com/gundam-mcci2026/" target="_blank" rel="noopener noreferrer" class="project-link">Explore the materials project →</a>
+            </article>
+          </div>
         </div>
       </div>
     </section>
@@ -158,7 +192,7 @@
                 <span class="project-status">PRODUCTION</span>
               </div>
               <p class="project-description">
-                Reduced OCR inference training costs by 12% through DSPy benchmarking at Indico Data.
+                Built a DSPy OCR inference pipeline and reduced prompt-training spending by 12% and time requirements by 30%, while maintaining F1 accuracy at Indico Data.
               </p>
               <div class="project-impact">
                 <i class="fas fa-dollar-sign"></i> 12% cost reduction
@@ -177,10 +211,10 @@
                 <span class="project-status">INTERNAL TOOL</span>
               </div>
               <p class="project-description">
-                Built Streamlit-based tool for instant prompt quality feedback, improving ML team productivity at Indico Data.
+                Built and launched an LLM prompt-feedback tool for Indico Data clients, including Kubernetes deployment, internal routing and service orchestration.
               </p>
               <div class="project-impact">
-                <i class="fas fa-rocket"></i> ML Team Productivity Tool
+                <i class="fas fa-rocket"></i> Prompt feedback for Intake clients
               </div>
               <div class="project-tech">
                 <span class="tech-pill">Streamlit</span>
@@ -203,13 +237,13 @@
           <div class="project-card" style="max-width: 100%;">
             <div class="project-header">
               <h3>Nuggy - AI-Powered Dynamic Pricing</h3>
-              <span class="project-status live">STEALTH MODE</span>
+              <span class="project-status live">ACTIVE</span>
             </div>
             <p class="project-description">
-              Co-founding Nuggy to revolutionize cannabis retail with AI-powered dynamic pricing. Developing machine learning solutions to help dispensaries optimize margins and increase profitability.
+              As CTO and co-founder, I build AI-powered pricing for cannabis retail and a text-based agent for more than 100 users, using LangChain, SendBlue, Anthropic's API, and custom skills and harness.
             </p>
             <div class="project-impact">
-              <i class="fas fa-chart-line"></i> Currently working with early pilot partners
+              <i class="fas fa-chart-line"></i> Five-figure ARR within two months of launch
             </div>
             <div class="project-tech">
               <span class="tech-pill">Machine Learning</span>
@@ -239,7 +273,7 @@
 
     <!-- Footer -->
     <footer class="retro-footer">
-      <p>© 2025 Dakota Chang | Training models, solving problems</p>
+      <p>© 2026 Dakota Chang | Training models, solving problems</p>
     </footer>
   </div>
 
